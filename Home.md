@@ -68,6 +68,7 @@ some-ftc-directory/
 <pre lang="groovy">
 // ftc.type = 'external'
 // Double slashes are comments, so this is logically an empty file
+//
 // Full defaults are:
 // ftc {
 //   type = 'external'
