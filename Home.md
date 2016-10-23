@@ -67,7 +67,19 @@ some-ftc-directory/
 ### ftc-utilities/ftc-module.gradle
 <pre lang="groovy">
 // ftc.type = 'external'
-// Double slashes are comments, so an empty file is perfectly fine since external is default
+// Double slashes are comments, so this is logically an empty file
+// Full defaults are:
+// ftc {
+//   type = 'external'
+// }
+//
+// Maximum configuration:
+// ftc {
+//   type = 'injected'
+//   name = 'customProjectName'
+//   enabled = true
+//   srcDirs = 'java, src/java, ftc/java'
+// }
 </pre>
 
 ### ftc-utilities/build.gradle
